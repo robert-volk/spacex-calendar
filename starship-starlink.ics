@@ -9,9 +9,9 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:cmx7zuwsl2aenoje7ww3b1eny@spacenexus.us
-DTSTAMP:20261220T172341Z
-DTSTART:20261220T210129Z
-DTEND:20261220T221500Z
+DTSTAMP:20261220T213628Z
+DTSTART:20261221T210000Z
+DTEND:20261221T221500Z
 SUMMARY:Starship · Starlink Group 31-3 (Starship Flight 16)
 DESCRIPTION:16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\n\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours\, with the ship expected to attempt returning back to Starbase\, Texas on its launch pad by pad arms catching.\n\nThe booster’s primary objective o…\nProvider: SpaceX\nRocket: Starship V3\nMission: Starlink Group 31-3 (Starship Flight 16)\nWatch live: https://spacenexus.us/launch/cmx7zuwsl2aenoje7ww3b1eny/watch?utm_source=calendar&utm_medium=owned&utm_campaign=calendar-spacex\nCountdown\, stream and slip history: https://spacenexus.us/launch/cmx7zuwsl2aenoje7ww3b1eny?utm_source=calendar&utm_medium=owned&utm_campaign=calendar-spacex\nLaunch times move. This calendar follows the live manifest.
 LOCATION:SpaceX Starbase\, TX\, USA
@@ -19,7 +19,7 @@ URL:https://spacenexus.us/launch/cmx7zuwsl2aenoje7ww3b1eny?utm_source=calendar&u
 END:VEVENT
 BEGIN:VEVENT
 UID:cmvfj5b7d06ptkt8swn5xie6g@spacenexus.us
-DTSTAMP:20261220T172341Z
+DTSTAMP:20261220T213628Z
 DTSTART:20261223T200200Z
 DTEND:20261224T000200Z
 SUMMARY:Falcon 9 · Starlink Group 15-21
@@ -29,12 +29,11 @@ URL:https://spacenexus.us/launch/cmvfj5b7d06ptkt8swn5xie6g?utm_source=calendar&u
 END:VEVENT
 BEGIN:VEVENT
 UID:cmxf5l5ca0c271aqhlzv5orzy@spacenexus.us
-DTSTAMP:20261220T172341Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-TRANSP:TRANSPARENT
+DTSTAMP:20261220T213628Z
+DTSTART:20261230T182100Z
+DTEND:20261230T222100Z
 SUMMARY:Falcon 9 · Starlink Group 15-19
-DESCRIPTION:The launch provider has set the day but not the time yet. The time appears here once it is announced.\nA batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.\nProvider: SpaceX\nRocket: Falcon 9 Block 5\nMission: Starlink Group 15-19\nWatch live: https://spacenexus.us/launch/cmxf5l5ca0c271aqhlzv5orzy/watch?utm_source=calendar&utm_medium=owned&utm_campaign=calendar-spacex\nCountdown\, stream and slip history: https://spacenexus.us/launch/cmxf5l5ca0c271aqhlzv5orzy?utm_source=calendar&utm_medium=owned&utm_campaign=calendar-spacex\nLaunch times move. This calendar follows the live manifest.
+DESCRIPTION:A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.\nProvider: SpaceX\nRocket: Falcon 9 Block 5\nMission: Starlink Group 15-19\nWatch live: https://spacenexus.us/launch/cmxf5l5ca0c271aqhlzv5orzy/watch?utm_source=calendar&utm_medium=owned&utm_campaign=calendar-spacex\nCountdown\, stream and slip history: https://spacenexus.us/launch/cmxf5l5ca0c271aqhlzv5orzy?utm_source=calendar&utm_medium=owned&utm_campaign=calendar-spacex\nLaunch times move. This calendar follows the live manifest.
 LOCATION:Vandenberg SFB\, CA\, USA
 URL:https://spacenexus.us/launch/cmxf5l5ca0c271aqhlzv5orzy?utm_source=calendar&utm_medium=owned&utm_campaign=calendar-spacex
 END:VEVENT
