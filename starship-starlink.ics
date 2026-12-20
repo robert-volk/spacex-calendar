@@ -9,8 +9,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:cmvfj5b7d06ptkt8swn5xie6g@spacenexus.us
-DTSTAMP:20261218T215853Z
-DTSTART:20261220T204500Z
+DTSTAMP:20261220T045931Z
+DTSTART:20261220T205929Z
 DTEND:20261221T004500Z
 SUMMARY:Falcon 9 · Starlink Group 15-21
 DESCRIPTION:A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.\nProvider: SpaceX\nRocket: Falcon 9 Block 5\nMission: Starlink Group 15-21\nWatch live: https://spacenexus.us/launch/cmvfj5b7d06ptkt8swn5xie6g/watch?utm_source=calendar&utm_medium=owned&utm_campaign=calendar-spacex\nCountdown\, stream and slip history: https://spacenexus.us/launch/cmvfj5b7d06ptkt8swn5xie6g?utm_source=calendar&utm_medium=owned&utm_campaign=calendar-spacex\nLaunch times move. This calendar follows the live manifest.
@@ -19,7 +19,7 @@ URL:https://spacenexus.us/launch/cmvfj5b7d06ptkt8swn5xie6g?utm_source=calendar&u
 END:VEVENT
 BEGIN:VEVENT
 UID:cmx7zuwsl2aenoje7ww3b1eny@spacenexus.us
-DTSTAMP:20261218T215853Z
+DTSTAMP:20261220T045931Z
 DTSTART:20261220T210000Z
 DTEND:20261220T221500Z
 SUMMARY:Starship · Starlink Group 31-3 (Starship Flight 16)
@@ -29,7 +29,7 @@ URL:https://spacenexus.us/launch/cmx7zuwsl2aenoje7ww3b1eny?utm_source=calendar&u
 END:VEVENT
 BEGIN:VEVENT
 UID:cmxf5l5ca0c271aqhlzv5orzy@spacenexus.us
-DTSTAMP:20261218T215853Z
+DTSTAMP:20261220T045931Z
 DTSTART:20261223T200200Z
 DTEND:20261224T000200Z
 SUMMARY:Falcon 9 · Starlink Group 15-19
