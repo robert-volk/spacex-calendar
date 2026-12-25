@@ -9,8 +9,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:cmvfj5b7d06ptkt8swn5xie6g@spacenexus.us
-DTSTAMP:20261224T225402Z
-DTSTART:20261226T191800Z
+DTSTAMP:20261225T225429Z
+DTSTART:20261226T200000Z
 DTEND:20261226T231800Z
 SUMMARY:Falcon 9 · Starlink Group 15-21
 DESCRIPTION:A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.\nProvider: SpaceX\nRocket: Falcon 9 Block 5\nMission: Starlink Group 15-21\nWatch live: https://spacenexus.us/launch/cmvfj5b7d06ptkt8swn5xie6g/watch?utm_source=calendar&utm_medium=owned&utm_campaign=calendar-spacex\nCountdown\, stream and slip history: https://spacenexus.us/launch/cmvfj5b7d06ptkt8swn5xie6g?utm_source=calendar&utm_medium=owned&utm_campaign=calendar-spacex\nLaunch times move. This calendar follows the live manifest.
@@ -19,7 +19,7 @@ URL:https://spacenexus.us/launch/cmvfj5b7d06ptkt8swn5xie6g?utm_source=calendar&u
 END:VEVENT
 BEGIN:VEVENT
 UID:cmxf5l5ca0c271aqhlzv5orzy@spacenexus.us
-DTSTAMP:20261224T225402Z
+DTSTAMP:20261225T225429Z
 DTSTART:20270102T173800Z
 DTEND:20270102T213800Z
 SUMMARY:Falcon 9 · Starlink Group 15-19
